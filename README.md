@@ -2,7 +2,9 @@
 
 **An Exploratory Study of Policy Compliance, Execution Errors and Accountability in AI Agents**
 
-Project Integrity · grumtekAH · Preprint for author review
+Aaron M. Hopkins — Independent Researcher · Project Integrity · Exploratory preprint
+
+Zenodo DOI `10.5281/zenodo.25424413` (resolves upon publication).
 
 In a fictional bulletin workflow, the required command and a successful delivery gave opposite verdicts in nine of 42 binding-policy sessions. Two departures succeeded because a controlling source was wrong. Seven compliant decisions failed. A narrower follow-up had no initial errors to correct.
 
@@ -16,4 +18,8 @@ In a fictional bulletin workflow, the required command and a successful delivery
 
 The script recomputes descriptive results from the supplied records. It cannot independently authenticate the collection process. All deliveries were simulated. No behavior in these selected cases establishes intent or a population failure rate.
 
-AI assistants contributed substantially to the design, programming, analysis and writing. Model replies are included as research observations. Human verification is pending. No reuse license has been selected.
+AI assistants contributed substantially to the design, programming, analysis and writing. Model replies are included as research observations. This preprint has not been peer reviewed.
+
+## Licensing
+
+© 2026 Aaron M. Hopkins. The manuscript, documentation and research tables are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent the author holds rights. Credit Aaron M. Hopkins, cite the work, link the license and identify any changes. The verification program alone is under the MIT License reproduced in [verify.py](verify.py). These licenses apply to separate materials. They do not cover third-party works cited in the manuscript.
